@@ -1,0 +1,83 @@
+---
+title: "AY 26/27 Sem 1"
+toc: true
+toc-title: "Modules"
+toc-depth: 2
+---
+
+## CS2103T Software Engineering
+
+### Topics
+- Git
+- Software Testing
+- Software Design and Requirements
+- Project Management
+- UML diagrams
+
+## CS2109S Introduction to AI and Machine Learning
+
+### Topics
+- Intelligent Agents
+- Search Algorithms (Systematic, Local, Adversarial Search)
+- Decision Tree and Entropy
+- Linear Regression
+- Logistic Regression
+- Regularisation and Kernels
+- Neural Networks
+- Convolutional Neural Networks
+- Recurrent Neural Networks
+- Attention Neutal Networks
+- Unsupervised Learning
+
+## CS3230 Design and Analysis of Algorithms
+
+### Topics
+- Asymptotic Analysis
+- Recurrences and Master Theorem
+- Proof of Correctness of Iterative and Recursive Algorithms
+- Divide and Conquer
+- Randomised Algorithms
+- Dynamic Programming
+- Greedy Algorithms
+- Amortized Analysis
+- NP-Completeness
+- Sorting in Linear-Time and Order Statistics
+
+## ST3236 Stochastic Processes 1
+
+### Topics
+
+- Markov Chains
+- Stopping Times, First Step Analysis and Optional Stopping Theorem
+- Martingale
+- Branching Processes
+- Classification of States
+- Convergence of Markov Chain
+- Stationarity and Balance Equations
+- Markov Chain Monte Carlo and Metropolis Hastings Algorithm
+- Poisson Processes
+
+### Midterm Cheatsheet
+
+```{=html}
+<iframe
+  src="MA3238_Midterm%20Cheatsheet.pdf"
+  title="ST3236 Midterm Cheatsheet"
+  width="100%"
+  height="300"
+  style="border: none;">
+</iframe>
+```
+
+### Finals Cheatsheet
+
+```{=html}
+<iframe
+  src="MA3238_Finals%20Cheatsheet.pdf"
+  title="ST3236 Finals Cheatsheet"
+  width="100%"
+  height="300"
+  style="border: none;">
+</iframe>
+```
+

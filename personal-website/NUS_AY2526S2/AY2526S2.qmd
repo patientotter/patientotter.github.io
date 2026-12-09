@@ -1,0 +1,70 @@
+---
+title: "AY 25/26 Sem 2"
+toc: true
+toc-title: "Modules"
+toc-depth: 2
+---
+
+## CS2040S Data Structure and Algorithms
+
+### Topics
+- Sorting algorithms
+- AVL Tree
+- Hashing
+- Heaps
+- Graphs, BFS, DFS
+- Single Source Shortest Path
+- Union-Find Disjoint Set
+- Minimum Spanning Tree, Prims and Kruskals
+- Dynamic Programming
+
+## CS2106 Introduction to Operating Systems
+
+### Topics
+- Process Abstraction
+- Process Scheduling
+- IPC
+- Threads
+- Synchronisation
+- Memory Management
+- Disjoint Memory Schemes
+- Virtual Memory Management
+- File Management Introduction
+- File System Implementations
+
+## MA1522 Linear Algebra for Computing
+
+### Topics
+- Systems of Linear Equations, Gaussian Elimination and LU Factorisation
+- Matrix Algebra, Inverses and Determinants
+- Vector Spaces, Subspaces, Linear Independence, Basis and Dimension
+- Row, Column and Null Spaces; Rank–Nullity Theorem
+- Linear Transformations and Change of Basis
+- Eigenvalues, Eigenvectors and Diagonalisation
+- Orthogonality, Gram–Schmidt and QR Factorisation
+- Orthogonal Projections, Least Squares and SVD
+
+## MA2104 Multivariable Calculus
+
+### Topics
+- 3D Coordinates, Vectors, Cylinders and Quadric Surfaces
+- Vector Functions and Space Curves
+- Limits, Continuity, Partial Derivatives and Chain Rule
+- Tangent Planes, Linear Approximations, Directional Derivatives and Gradients
+- Extreme Values and Lagrange Multipliers
+- Double and Triple Integrals; Polar, Cylindrical and Spherical Coordinates; Change of Variables
+- Vector Fields, Line Integrals and Green’s Theorem
+- Parametric Surfaces, Surface Areas and Surface Integrals
+- Curl, Divergence, Divergence Theorem and Stokes’ Theorem
+
+## ST2131 Probability
+
+### Topics
+- Combinatorics
+- Conditional Probability
+- Discrete Distributions
+- Continuous Distributions
+- Joint Distributions
+- Conditional Distributions
+- Expectation and Moment Generating Functions
+- Limit Theorems

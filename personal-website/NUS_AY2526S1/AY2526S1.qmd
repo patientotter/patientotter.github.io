@@ -1,0 +1,66 @@
+---
+title: "AY 25/26 Sem 1"
+toc: true
+toc-title: "Modules"
+toc-depth: 2
+---
+
+## CS2030S Programming Methodology II
+
+### Topics
+- Class and Compilation
+- Object-Oriented Programming
+- Polymorphism
+- Types and Exceptions
+- Generics
+- Wildcards and Inference
+- Immutable and Nested Class
+- Lambda and Lazy
+- Infinite List and Stream
+- Monad and Parallel Stream
+- Asynchronous Computation
+
+## CS2100 Computer Organisation
+
+### Topics
+- C Programming
+- Data Representation and Number Systems
+- Pointers and Functions
+- Arrays, Strings, and Structs
+- MIPS
+- Instruction Set Architecture
+- MIPS Datapath
+- MIPS Control Path
+- Boolean Algebra
+- Logic Circuits
+- Combinational Circuits
+- MSI Components
+- Sequential Logic
+- Pipelining
+- Cache
+
+## CS1231S Discrete Structures
+
+### Topics
+- Propositional logic and predicate logic
+- Proof techniques
+- Set Theory
+- Relations
+- Functions
+- Mathematical Induction
+- Cardinality
+- Counting and Probability
+- Graphs and Trees
+
+## MA1521 Calculus for Computing
+
+### Topics
+- Real Numbers and Functions
+- Limits and Continuity
+- Derivatives & Applications of Differentiation
+- Integrals & Applications of Integration
+- Sequences and Series
+- Vectors and Geometry of Space
+- Functions of Several Variables
+- Double Integrals
+- Ordinary Differential Equations
