@@ -1,0 +1,338 @@
+[
+  {
+    "objectID": "NUS_AY2627S1/AY2627S1.html",
+    "href": "NUS_AY2627S1/AY2627S1.html",
+    "title": "AY 26/27 Sem 1",
+    "section": "",
+    "text": "Git\nSoftware Testing\nSoftware Design and Requirements\nProject Management\nUML diagrams",
+    "crumbs": [
+      "NUS AY 26/27 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2627S1/AY2627S1.html#cs2103t-software-engineering",
+    "href": "NUS_AY2627S1/AY2627S1.html#cs2103t-software-engineering",
+    "title": "AY 26/27 Sem 1",
+    "section": "",
+    "text": "Git\nSoftware Testing\nSoftware Design and Requirements\nProject Management\nUML diagrams",
+    "crumbs": [
+      "NUS AY 26/27 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2627S1/AY2627S1.html#cs2109s-introduction-to-ai-and-machine-learning",
+    "href": "NUS_AY2627S1/AY2627S1.html#cs2109s-introduction-to-ai-and-machine-learning",
+    "title": "AY 26/27 Sem 1",
+    "section": "CS2109S Introduction to AI and Machine Learning",
+    "text": "CS2109S Introduction to AI and Machine Learning\n\nTopics\n\nIntelligent Agents\nSearch Algorithms (Systematic, Local, Adversarial Search)\nDecision Tree and Entropy\nLinear Regression\nLogistic Regression\nRegularisation and Kernels\nNeural Networks\nConvolutional Neural Networks\nRecurrent Neural Networks\nAttention Neutal Networks\nUnsupervised Learning",
+    "crumbs": [
+      "NUS AY 26/27 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2627S1/AY2627S1.html#cs3230-design-and-analysis-of-algorithms",
+    "href": "NUS_AY2627S1/AY2627S1.html#cs3230-design-and-analysis-of-algorithms",
+    "title": "AY 26/27 Sem 1",
+    "section": "CS3230 Design and Analysis of Algorithms",
+    "text": "CS3230 Design and Analysis of Algorithms\n\nTopics\n\nAsymptotic Analysis\nRecurrences and Master Theorem\nProof of Correctness of Iterative and Recursive Algorithms\nDivide and Conquer\nRandomised Algorithms\nDynamic Programming\nGreedy Algorithms\nAmortized Analysis\nNP-Completeness\nSorting in Linear-Time and Order Statistics",
+    "crumbs": [
+      "NUS AY 26/27 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2627S1/AY2627S1.html#st3236-stochastic-processes-1",
+    "href": "NUS_AY2627S1/AY2627S1.html#st3236-stochastic-processes-1",
+    "title": "AY 26/27 Sem 1",
+    "section": "ST3236 Stochastic Processes 1",
+    "text": "ST3236 Stochastic Processes 1\n\nTopics\n\nMarkov Chains\nStopping Times, First Step Analysis and Optional Stopping Theorem\nMartingale\nBranching Processes\nClassification of States\nConvergence of Markov Chain\nStationarity and Balance Equations\nMarkov Chain Monte Carlo and Metropolis Hastings Algorithm\nPoisson Processes\n\n\n\nMidterm Cheatsheet\n\n\n\n\nFinals Cheatsheet",
+    "crumbs": [
+      "NUS AY 26/27 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S1/AY2526S1.html",
+    "href": "NUS_AY2526S1/AY2526S1.html",
+    "title": "AY 25/26 Sem 1",
+    "section": "",
+    "text": "Class and Compilation\nObject-Oriented Programming\nPolymorphism\nTypes and Exceptions\nGenerics\nWildcards and Inference\nImmutable and Nested Class\nLambda and Lazy\nInfinite List and Stream\nMonad and Parallel Stream\nAsynchronous Computation",
+    "crumbs": [
+      "NUS AY 25/26 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S1/AY2526S1.html#cs2030s-programming-methodology-ii",
+    "href": "NUS_AY2526S1/AY2526S1.html#cs2030s-programming-methodology-ii",
+    "title": "AY 25/26 Sem 1",
+    "section": "",
+    "text": "Class and Compilation\nObject-Oriented Programming\nPolymorphism\nTypes and Exceptions\nGenerics\nWildcards and Inference\nImmutable and Nested Class\nLambda and Lazy\nInfinite List and Stream\nMonad and Parallel Stream\nAsynchronous Computation",
+    "crumbs": [
+      "NUS AY 25/26 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S1/AY2526S1.html#cs2100-computer-organisation",
+    "href": "NUS_AY2526S1/AY2526S1.html#cs2100-computer-organisation",
+    "title": "AY 25/26 Sem 1",
+    "section": "CS2100 Computer Organisation",
+    "text": "CS2100 Computer Organisation\n\nTopics\n\nC Programming\nData Representation and Number Systems\nPointers and Functions\nArrays, Strings, and Structs\nMIPS\nInstruction Set Architecture\nMIPS Datapath\nMIPS Control Path\nBoolean Algebra\nLogic Circuits\nCombinational Circuits\nMSI Components\nSequential Logic\nPipelining\nCache",
+    "crumbs": [
+      "NUS AY 25/26 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S1/AY2526S1.html#cs1231s-discrete-structures",
+    "href": "NUS_AY2526S1/AY2526S1.html#cs1231s-discrete-structures",
+    "title": "AY 25/26 Sem 1",
+    "section": "CS1231S Discrete Structures",
+    "text": "CS1231S Discrete Structures\n\nTopics\n\nPropositional logic and predicate logic\nProof techniques\nSet Theory\nRelations\nFunctions\nMathematical Induction\nCardinality\nCounting and Probability\nGraphs and Trees",
+    "crumbs": [
+      "NUS AY 25/26 Sem 1"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S1/AY2526S1.html#ma1521-calculus-for-computing",
+    "href": "NUS_AY2526S1/AY2526S1.html#ma1521-calculus-for-computing",
+    "title": "AY 25/26 Sem 1",
+    "section": "MA1521 Calculus for Computing",
+    "text": "MA1521 Calculus for Computing\n\nTopics\n\nReal Numbers and Functions\nLimits and Continuity\nDerivatives & Applications of Differentiation\nIntegrals & Applications of Integration\nSequences and Series\nVectors and Geometry of Space\nFunctions of Several Variables\nDouble Integrals\nOrdinary Differential Equations",
+    "crumbs": [
+      "NUS AY 25/26 Sem 1"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html",
+    "href": "Leetcode/median_of_two_sorted_arrays.html",
+    "title": "Median of Two Sorted Arrays",
+    "section": "",
+    "text": "Given two integer arrays, nums1 and nums2, each sorted in nondecreasing order, return the median of all their elements together. At least one array is nonempty.\nThe target time complexity is \\(O(\\log(m+n))\\), where \\(m\\) and \\(n\\) are the array lengths.\n\n\n\nnums1\nnums2\nMedian\nExplanation\n\n\n\n\n[1, 3]\n[2]\n2.0\nThe combined order is [1, 2, 3].\n\n\n[1, 2]\n[3, 4]\n2.5\nThe two middle values are 2 and 3.\n\n\n[]\n[1]\n1.0\nOne input may be empty.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#problem",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#problem",
+    "title": "Median of Two Sorted Arrays",
+    "section": "",
+    "text": "Given two integer arrays, nums1 and nums2, each sorted in nondecreasing order, return the median of all their elements together. At least one array is nonempty.\nThe target time complexity is \\(O(\\log(m+n))\\), where \\(m\\) and \\(n\\) are the array lengths.\n\n\n\nnums1\nnums2\nMedian\nExplanation\n\n\n\n\n[1, 3]\n[2]\n2.0\nThe combined order is [1, 2, 3].\n\n\n[1, 2]\n[3, 4]\n2.5\nThe two middle values are 2 and 3.\n\n\n[]\n[1]\n1.0\nOne input may be empty.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#main-idea",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#main-idea",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Main idea",
+    "text": "Main idea\nPartition both arrays into a left portion and a right portion. Choose the cuts so that:\n\nThe left side contains \\(\\lceil(m+n)/2\\rceil\\) elements in total.\nEvery element on the left is less than or equal to every element on the right.\n\nThe left side has one extra element when the total is odd. Once the partition is valid, the median is determined by the values immediately beside the cuts.\nWe binary search nums2, keeping it as the smaller array by swapping the arguments when necessary.\n\nCut positions are counts\nLet m be the number of elements taken from nums2 for the left side. Then:\nint half = (total + 1) / 2;\nint m2 = half - m;\nHere, m2 is the number taken from nums1. These variables represent counts, not the indices of the last elements on the left.\n\n\n\nBoundary\nMeaning\nValue when present\n\n\n\n\nleft1\nLast element of nums1 on the left\nnums1[m2 - 1]\n\n\nright1\nFirst element of nums1 on the right\nnums1[m2]\n\n\nleft2\nLast element of nums2 on the left\nnums2[m - 1]\n\n\nright2\nFirst element of nums2 on the right\nnums2[m]\n\n\n\n\n\nCheck the partition\nSince each array is already sorted, its own left portion is already less than or equal to its right portion. We only need the two cross-array checks:\n\\[\n\\text{left1} \\leq \\text{right2}\n\\quad\\text{and}\\quad\n\\text{left2} \\leq \\text{right1}.\n\\]\nIf left2 &gt; right1, too many elements from nums2 are on the left, so decrease m.\nOtherwise, if the partition is invalid, left1 &gt; right2: too few elements from nums2 are on the left, so increase m.\n\n\nHandle empty portions\nA cut can be at either end of an array. Use INT_MIN for a missing left boundary and INT_MAX for a missing right boundary. These values allow the same comparisons to work without reading outside an array.\nThe search interval is [0, l2], inclusive, because an array of length l2 has l2 + 1 possible cuts.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#c-solution",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#c-solution",
+    "title": "Median of Two Sorted Arrays",
+    "section": "C++ solution",
+    "text": "C++ solution\n#include &lt;algorithm&gt;\n#include &lt;climits&gt;\n#include &lt;vector&gt;\nusing namespace std;\n\nclass Solution {\npublic:\n    double findMedianSortedArrays(vector&lt;int&gt;& nums1,\n                                  vector&lt;int&gt;& nums2) {\n        int l1 = nums1.size();\n        int l2 = nums2.size();\n\n        // Binary search the smaller array: nums2.\n        if (l2 &gt; l1) {\n            return findMedianSortedArrays(nums2, nums1);\n        }\n\n        int total = l1 + l2;\n        int half = (total + 1) / 2;\n        int left = 0, right = l2;\n\n        while (left &lt;= right) {\n            int m = left + (right - left) / 2;\n            int m2 = half - m;\n\n            int left1  = (m2 == 0)  ? INT_MIN : nums1[m2 - 1];\n            int right1 = (m2 == l1) ? INT_MAX : nums1[m2];\n            int left2  = (m == 0)   ? INT_MIN : nums2[m - 1];\n            int right2 = (m == l2)  ? INT_MAX : nums2[m];\n\n            if (left1 &lt;= right2 && left2 &lt;= right1) {\n                if (total % 2 == 1) {\n                    return max(left1, left2);\n                }\n\n                return (static_cast&lt;double&gt;(max(left1, left2))\n                        + min(right1, right2)) / 2.0;\n            }\n\n            if (left2 &gt; right1) {\n                right = m - 1;\n            } else {\n                left = m + 1;\n            }\n        }\n\n        return 0.0; // Unreachable for valid inputs.\n    }\n};\nThe cast to double happens before addition, preventing integer overflow when averaging two large values. Dividing by 2.0 preserves fractional medians.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#worked-example",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#worked-example",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Worked example",
+    "text": "Worked example\nTake:\nnums1 = {7, 11, 18, 19, 21, 25};\nnums2 = {1, 3, 8, 9, 15};\nThere are 11 elements, so half = 6. Start with left = 0 and right = 5.\n\n\n\n\n\n\n\n\n\n\n\n\n\nStep\nm\nm2\nleft1\nright1\nleft2\nright2\nDecision\n\n\n\n\n1\n2\n4\n19\n21\n3\n8\n19 &gt; 8; increase m by setting left = 3.\n\n\n2\n4\n2\n11\n18\n9\n15\nBoth cross-array checks pass.\n\n\n\nAt the valid partition:\n\n\n\nArray\nLeft portion\nRight portion\n\n\n\n\nnums1\n[7, 11]\n[18, 19, 21, 25]\n\n\nnums2\n[1, 3, 8, 9]\n[15]\n\n\n\nThe left side contains six elements. Its largest value is max(11, 9) = 11, which is the median.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#why-it-works",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#why-it-works",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Why it works",
+    "text": "Why it works\nCorrect size. The cuts always satisfy m + m2 = half, so the left side has exactly the required number of elements. Because nums2 is the smaller array, every searched cut also gives a cut within the bounds of nums1.\nCorrect order. The arrays’ internal ordering and the two cross-array comparisons ensure every left-side element is at most every right-side element.\nSafe search direction. If left2 &gt; right1, increasing m cannot fix the problem: left2 cannot decrease, while right1 cannot increase. We must search smaller cuts. Similarly, if left1 &gt; right2, decreasing m cannot fix the problem, so we search larger cuts.\nCorrect median. At a valid partition, an odd total gives the median as the largest left-side value. An even total gives it as the average of the largest left-side value and smallest right-side value.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#changes-from-your-original-code",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#changes-from-your-original-code",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Changes from your original code",
+    "text": "Changes from your original code\n\n\n\n\n\n\n\nOriginal issue\nCorrection\n\n\n\n\nOnly one partition was checked.\nAdd a binary search loop and update its bounds.\n\n\nThe cut was treated as an element index.\nTreat it as a count and search from 0 through the smaller array’s length.\n\n\nDirect indexing could go outside the arrays.\nHandle missing boundaries with INT_MIN and INT_MAX.\n\n\nThe second cross-array comparison was reversed.\nCheck left2 &lt;= right1, alongside left1 &lt;= right2.\n\n\nStrict &lt; comparisons rejected some duplicates.\nUse &lt;=.\n\n\nThe odd-length return was unfinished.\nReturn max(left1, left2).\n\n\nAveraging integers could truncate or overflow.\nConvert before adding and divide by 2.0.\n\n\nm2 was undeclared and some semicolons were missing.\nDeclare variables and complete the statements.\n\n\n\nYour original m2 = h - m - 2 formula uses a different convention: m and m2 are the indices of the last elements on the left, and h is that side’s size. Under that convention, a partition may have index -1. The count convention above avoids using -1 as a cut position.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#complexity",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#complexity",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Complexity",
+    "text": "Complexity\nLet \\(s = \\min(l_1, l_2)\\).\n\nTime: \\(O(\\log(s+1))\\) partition checks, with constant work per check. For an empty smaller array, there is one check.\nExtra space: \\(O(1)\\). The argument swap adds at most one recursive call and does not copy the vectors.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html",
+    "href": "Leetcode/rescue-boats.html",
+    "title": "Boats (Greedy)",
+    "section": "",
+    "text": "Given people’s weights and a boat’s weight limit, find the minimum number of boats needed.\nEach boat carries at most two people, and their combined weight must not exceed the limit. Assume every person can fit individually.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#problem",
+    "href": "Leetcode/rescue-boats.html#problem",
+    "title": "Boats (Greedy)",
+    "section": "",
+    "text": "Given people’s weights and a boat’s weight limit, find the minimum number of boats needed.\nEach boat carries at most two people, and their combined weight must not exceed the limit. Assume every person can fit individually.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#approach-buckets-two-pointers",
+    "href": "Leetcode/rescue-boats.html#approach-buckets-two-pointers",
+    "title": "Boats (Greedy)",
+    "section": "Approach: Buckets + Two Pointers",
+    "text": "Approach: Buckets + Two Pointers\nInstead of sorting, count how many people have each weight:\n\nbuckets[w]: number of remaining people with weight w.\nstart: lightest remaining weight.\nend: heaviest remaining weight.\n\nFor each boat:\n\nTake the heaviest remaining person.\nPair them with the lightest person if they fit.\nOtherwise, send the heaviest person alone.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#c-implementation",
+    "href": "Leetcode/rescue-boats.html#c-implementation",
+    "title": "Boats (Greedy)",
+    "section": "C++ Implementation",
+    "text": "C++ Implementation\nclass Solution {\npublic:\n    int numRescueBoats(vector&lt;int&gt;& people, int limit) {\n        vector&lt;int&gt; buckets(limit + 1, 0);\n\n        for (int p : people) {\n            buckets[p]++;\n        }\n\n        int start = 0;\n        int end = limit;\n        int solution = 0;\n\n        while (start &lt;= end) {\n            // Find the lightest remaining person.\n            while (start &lt;= end && buckets[start] == 0) {\n                start++;\n            }\n\n            // Find the heaviest remaining person.\n            while (start &lt;= end && buckets[end] == 0) {\n                end--;\n            }\n\n            if (start &gt; end) {\n                break;\n            }\n\n            solution++;\n            buckets[end]--;\n\n            // Add the lightest person if they fit and still exist.\n            if (start + end &lt;= limit && buckets[start] &gt; 0) {\n                buckets[start]--;\n            }\n        }\n\n        return solution;\n    }\n};",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#example",
+    "href": "Leetcode/rescue-boats.html#example",
+    "title": "Boats (Greedy)",
+    "section": "Example",
+    "text": "Example\nInput: people = [3, 2, 2, 1], limit = 3\n\n\n\nBoat\nPassengers\nTotal weight\n\n\n\n\n1\n3\n3\n\n\n2\n2, 1\n3\n\n\n3\n2\n2\n\n\n\nAnswer: 3 boats.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#why-the-greedy-choice-works",
+    "href": "Leetcode/rescue-boats.html#why-the-greedy-choice-works",
+    "title": "Boats (Greedy)",
+    "section": "Why the Greedy Choice Works",
+    "text": "Why the Greedy Choice Works\nLet \\(h\\) be the heaviest remaining person and \\(\\ell\\) the lightest.\nIf \\(h + \\ell &gt; L\\), then \\(h\\) cannot share with anyone, so they must travel alone.\nOtherwise, pairing them is safe. In an optimal arrangement, if they are on separate boats with partners \\(x\\) and \\(y\\), swap the pairs to \\((h,\\ell)\\) and \\((x,y)\\). Since \\(y \\le h\\) and the original pair \\((h,x)\\) fitted, \\(x+y \\le x+h \\le L\\). If either person originally travelled alone, the swap also needs no additional boats.\nThus, an optimal arrangement can always use this greedy choice.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#important-detail",
+    "href": "Leetcode/rescue-boats.html#important-detail",
+    "title": "Boats (Greedy)",
+    "section": "Important Detail",
+    "text": "Important Detail\nWhy check buckets[start] &gt; 0 after removing the heaviest person?\nWhen start == end, both pointers refer to the same bucket. If only one person remained, removing them makes that bucket zero. The check prevents counting that person twice.",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "Leetcode/rescue-boats.html#complexity",
+    "href": "Leetcode/rescue-boats.html#complexity",
+    "title": "Boats (Greedy)",
+    "section": "Complexity",
+    "text": "Complexity\nLet \\(n\\) be the number of people and \\(L\\) the weight limit.\n\nCounting people takes \\(O(n)\\).\nBoth pointers move through at most \\(L+1\\) weight values.\nEach boat removes at least one person, so there are at most \\(n\\) boats.\n\n\\[\n\\text{Time} = O(n + L)\n\\]\n\\[\n\\text{Extra space} = O(L)\n\\]",
+    "crumbs": [
+      "Leetcode",
+      "Boats (Greedy)"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html",
+    "href": "NUS_AY2526S2/AY2526S2.html",
+    "title": "AY 25/26 Sem 2",
+    "section": "",
+    "text": "Sorting algorithms\nAVL Tree\nHashing\nHeaps\nGraphs, BFS, DFS\nSingle Source Shortest Path\nUnion-Find Disjoint Set\nMinimum Spanning Tree, Prims and Kruskals\nDynamic Programming",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html#cs2040s-data-structure-and-algorithms",
+    "href": "NUS_AY2526S2/AY2526S2.html#cs2040s-data-structure-and-algorithms",
+    "title": "AY 25/26 Sem 2",
+    "section": "",
+    "text": "Sorting algorithms\nAVL Tree\nHashing\nHeaps\nGraphs, BFS, DFS\nSingle Source Shortest Path\nUnion-Find Disjoint Set\nMinimum Spanning Tree, Prims and Kruskals\nDynamic Programming",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html#cs2106-introduction-to-operating-systems",
+    "href": "NUS_AY2526S2/AY2526S2.html#cs2106-introduction-to-operating-systems",
+    "title": "AY 25/26 Sem 2",
+    "section": "CS2106 Introduction to Operating Systems",
+    "text": "CS2106 Introduction to Operating Systems\n\nTopics\n\nProcess Abstraction\nProcess Scheduling\nIPC\nThreads\nSynchronisation\nMemory Management\nDisjoint Memory Schemes\nVirtual Memory Management\nFile Management Introduction\nFile System Implementations",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html#ma1522-linear-algebra-for-computing",
+    "href": "NUS_AY2526S2/AY2526S2.html#ma1522-linear-algebra-for-computing",
+    "title": "AY 25/26 Sem 2",
+    "section": "MA1522 Linear Algebra for Computing",
+    "text": "MA1522 Linear Algebra for Computing\n\nTopics\n\nSystems of Linear Equations, Gaussian Elimination and LU Factorisation\nMatrix Algebra, Inverses and Determinants\nVector Spaces, Subspaces, Linear Independence, Basis and Dimension\nRow, Column and Null Spaces; Rank–Nullity Theorem\nLinear Transformations and Change of Basis\nEigenvalues, Eigenvectors and Diagonalisation\nOrthogonality, Gram–Schmidt and QR Factorisation\nOrthogonal Projections, Least Squares and SVD",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html#ma2104-multivariable-calculus",
+    "href": "NUS_AY2526S2/AY2526S2.html#ma2104-multivariable-calculus",
+    "title": "AY 25/26 Sem 2",
+    "section": "MA2104 Multivariable Calculus",
+    "text": "MA2104 Multivariable Calculus\n\nTopics\n\n3D Coordinates, Vectors, Cylinders and Quadric Surfaces\nVector Functions and Space Curves\nLimits, Continuity, Partial Derivatives and Chain Rule\nTangent Planes, Linear Approximations, Directional Derivatives and Gradients\nExtreme Values and Lagrange Multipliers\nDouble and Triple Integrals; Polar, Cylindrical and Spherical Coordinates; Change of Variables\nVector Fields, Line Integrals and Green’s Theorem\nParametric Surfaces, Surface Areas and Surface Integrals\nCurl, Divergence, Divergence Theorem and Stokes’ Theorem",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  },
+  {
+    "objectID": "NUS_AY2526S2/AY2526S2.html#st2131-probability",
+    "href": "NUS_AY2526S2/AY2526S2.html#st2131-probability",
+    "title": "AY 25/26 Sem 2",
+    "section": "ST2131 Probability",
+    "text": "ST2131 Probability\n\nTopics\n\nCombinatorics\nConditional Probability\nDiscrete Distributions\nContinuous Distributions\nJoint Distributions\nConditional Distributions\nExpectation and Moment Generating Functions\nLimit Theorems",
+    "crumbs": [
+      "NUS AY 25/26 Sem 2"
+    ]
+  }
+]
