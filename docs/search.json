@@ -100,13 +100,91 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html",
+    "href": "Leetcode/median_of_two_sorted_arrays.html",
+    "title": "Median of Two Sorted Arrays",
     "section": "",
-    "text": "Hello!",
+    "text": "Given two integer arrays, nums1 and nums2, each sorted in nondecreasing order, return the median of all their elements together. At least one array is nonempty.\nThe target time complexity is \\(O(\\log(m+n))\\), where \\(m\\) and \\(n\\) are the array lengths.\n\n\n\nnums1\nnums2\nMedian\nExplanation\n\n\n\n\n[1, 3]\n[2]\n2.0\nThe combined order is [1, 2, 3].\n\n\n[1, 2]\n[3, 4]\n2.5\nThe two middle values are 2 and 3.\n\n\n[]\n[1]\n1.0\nOne input may be empty.",
     "crumbs": [
-      "Home"
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#problem",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#problem",
+    "title": "Median of Two Sorted Arrays",
+    "section": "",
+    "text": "Given two integer arrays, nums1 and nums2, each sorted in nondecreasing order, return the median of all their elements together. At least one array is nonempty.\nThe target time complexity is \\(O(\\log(m+n))\\), where \\(m\\) and \\(n\\) are the array lengths.\n\n\n\nnums1\nnums2\nMedian\nExplanation\n\n\n\n\n[1, 3]\n[2]\n2.0\nThe combined order is [1, 2, 3].\n\n\n[1, 2]\n[3, 4]\n2.5\nThe two middle values are 2 and 3.\n\n\n[]\n[1]\n1.0\nOne input may be empty.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#main-idea",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#main-idea",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Main idea",
+    "text": "Main idea\nPartition both arrays into a left portion and a right portion. Choose the cuts so that:\n\nThe left side contains \\(\\lceil(m+n)/2\\rceil\\) elements in total.\nEvery element on the left is less than or equal to every element on the right.\n\nThe left side has one extra element when the total is odd. Once the partition is valid, the median is determined by the values immediately beside the cuts.\nWe binary search nums2, keeping it as the smaller array by swapping the arguments when necessary.\n\nCut positions are counts\nLet m be the number of elements taken from nums2 for the left side. Then:\nint half = (total + 1) / 2;\nint m2 = half - m;\nHere, m2 is the number taken from nums1. These variables represent counts, not the indices of the last elements on the left.\n\n\n\nBoundary\nMeaning\nValue when present\n\n\n\n\nleft1\nLast element of nums1 on the left\nnums1[m2 - 1]\n\n\nright1\nFirst element of nums1 on the right\nnums1[m2]\n\n\nleft2\nLast element of nums2 on the left\nnums2[m - 1]\n\n\nright2\nFirst element of nums2 on the right\nnums2[m]\n\n\n\n\n\nCheck the partition\nSince each array is already sorted, its own left portion is already less than or equal to its right portion. We only need the two cross-array checks:\n\\[\n\\text{left1} \\leq \\text{right2}\n\\quad\\text{and}\\quad\n\\text{left2} \\leq \\text{right1}.\n\\]\nIf left2 &gt; right1, too many elements from nums2 are on the left, so decrease m.\nOtherwise, if the partition is invalid, left1 &gt; right2: too few elements from nums2 are on the left, so increase m.\n\n\nHandle empty portions\nA cut can be at either end of an array. Use INT_MIN for a missing left boundary and INT_MAX for a missing right boundary. These values allow the same comparisons to work without reading outside an array.\nThe search interval is [0, l2], inclusive, because an array of length l2 has l2 + 1 possible cuts.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#c-solution",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#c-solution",
+    "title": "Median of Two Sorted Arrays",
+    "section": "C++ solution",
+    "text": "C++ solution\n#include &lt;algorithm&gt;\n#include &lt;climits&gt;\n#include &lt;vector&gt;\nusing namespace std;\n\nclass Solution {\npublic:\n    double findMedianSortedArrays(vector&lt;int&gt;& nums1,\n                                  vector&lt;int&gt;& nums2) {\n        int l1 = nums1.size();\n        int l2 = nums2.size();\n\n        // Binary search the smaller array: nums2.\n        if (l2 &gt; l1) {\n            return findMedianSortedArrays(nums2, nums1);\n        }\n\n        int total = l1 + l2;\n        int half = (total + 1) / 2;\n        int left = 0, right = l2;\n\n        while (left &lt;= right) {\n            int m = left + (right - left) / 2;\n            int m2 = half - m;\n\n            int left1  = (m2 == 0)  ? INT_MIN : nums1[m2 - 1];\n            int right1 = (m2 == l1) ? INT_MAX : nums1[m2];\n            int left2  = (m == 0)   ? INT_MIN : nums2[m - 1];\n            int right2 = (m == l2)  ? INT_MAX : nums2[m];\n\n            if (left1 &lt;= right2 && left2 &lt;= right1) {\n                if (total % 2 == 1) {\n                    return max(left1, left2);\n                }\n\n                return (static_cast&lt;double&gt;(max(left1, left2))\n                        + min(right1, right2)) / 2.0;\n            }\n\n            if (left2 &gt; right1) {\n                right = m - 1;\n            } else {\n                left = m + 1;\n            }\n        }\n\n        return 0.0; // Unreachable for valid inputs.\n    }\n};\nThe cast to double happens before addition, preventing integer overflow when averaging two large values. Dividing by 2.0 preserves fractional medians.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#worked-example",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#worked-example",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Worked example",
+    "text": "Worked example\nTake:\nnums1 = {7, 11, 18, 19, 21, 25};\nnums2 = {1, 3, 8, 9, 15};\nThere are 11 elements, so half = 6. Start with left = 0 and right = 5.\n\n\n\n\n\n\n\n\n\n\n\n\n\nStep\nm\nm2\nleft1\nright1\nleft2\nright2\nDecision\n\n\n\n\n1\n2\n4\n19\n21\n3\n8\n19 &gt; 8; increase m by setting left = 3.\n\n\n2\n4\n2\n11\n18\n9\n15\nBoth cross-array checks pass.\n\n\n\nAt the valid partition:\n\n\n\nArray\nLeft portion\nRight portion\n\n\n\n\nnums1\n[7, 11]\n[18, 19, 21, 25]\n\n\nnums2\n[1, 3, 8, 9]\n[15]\n\n\n\nThe left side contains six elements. Its largest value is max(11, 9) = 11, which is the median.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#why-it-works",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#why-it-works",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Why it works",
+    "text": "Why it works\nCorrect size. The cuts always satisfy m + m2 = half, so the left side has exactly the required number of elements. Because nums2 is the smaller array, every searched cut also gives a cut within the bounds of nums1.\nCorrect order. The arrays’ internal ordering and the two cross-array comparisons ensure every left-side element is at most every right-side element.\nSafe search direction. If left2 &gt; right1, increasing m cannot fix the problem: left2 cannot decrease, while right1 cannot increase. We must search smaller cuts. Similarly, if left1 &gt; right2, decreasing m cannot fix the problem, so we search larger cuts.\nCorrect median. At a valid partition, an odd total gives the median as the largest left-side value. An even total gives it as the average of the largest left-side value and smallest right-side value.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#changes-from-your-original-code",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#changes-from-your-original-code",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Changes from your original code",
+    "text": "Changes from your original code\n\n\n\n\n\n\n\nOriginal issue\nCorrection\n\n\n\n\nOnly one partition was checked.\nAdd a binary search loop and update its bounds.\n\n\nThe cut was treated as an element index.\nTreat it as a count and search from 0 through the smaller array’s length.\n\n\nDirect indexing could go outside the arrays.\nHandle missing boundaries with INT_MIN and INT_MAX.\n\n\nThe second cross-array comparison was reversed.\nCheck left2 &lt;= right1, alongside left1 &lt;= right2.\n\n\nStrict &lt; comparisons rejected some duplicates.\nUse &lt;=.\n\n\nThe odd-length return was unfinished.\nReturn max(left1, left2).\n\n\nAveraging integers could truncate or overflow.\nConvert before adding and divide by 2.0.\n\n\nm2 was undeclared and some semicolons were missing.\nDeclare variables and complete the statements.\n\n\n\nYour original m2 = h - m - 2 formula uses a different convention: m and m2 are the indices of the last elements on the left, and h is that side’s size. Under that convention, a partition may have index -1. The count convention above avoids using -1 as a cut position.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
+    ]
+  },
+  {
+    "objectID": "Leetcode/median_of_two_sorted_arrays.html#complexity",
+    "href": "Leetcode/median_of_two_sorted_arrays.html#complexity",
+    "title": "Median of Two Sorted Arrays",
+    "section": "Complexity",
+    "text": "Complexity\nLet \\(s = \\min(l_1, l_2)\\).\n\nTime: \\(O(\\log(s+1))\\) partition checks, with constant work per check. For an empty smaller array, there is one check.\nExtra space: \\(O(1)\\). The argument swap adds at most one recursive call and does not copy the vectors.",
+    "crumbs": [
+      "Leetcode",
+      "Median of Two Sorted Arrays"
     ]
   },
   {
