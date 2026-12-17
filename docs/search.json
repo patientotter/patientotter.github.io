@@ -188,6 +188,83 @@
     ]
   },
   {
+    "objectID": "Backend/Spring_Boot_Notes.html",
+    "href": "Backend/Spring_Boot_Notes.html",
+    "title": "Spring Boot",
+    "section": "",
+    "text": "A backend API for software engineer records. Using examples from a basic endpoint and Java model to a containerized PostgreSQL database, JPA persistence, a repository, a service, and HTTP operations for listing, creating, and retrieving records."
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#understand-the-request-flow",
+    "href": "Backend/Spring_Boot_Notes.html#understand-the-request-flow",
+    "title": "Spring Boot",
+    "section": "Understand the request flow",
+    "text": "Understand the request flow\n\n\n\n\n\n\nsequenceDiagram\n    participant C as HTTP client\n    participant A as Controller\n    participant S as Service\n    participant R as Repository\n    participant D as PostgreSQL\n    C-&gt;&gt;A: GET /api/v1/software-engineers/7\n    A-&gt;&gt;S: getById(7)\n    S-&gt;&gt;R: findById(7)\n    R-&gt;&gt;D: Query through JPA and JDBC\n    D--&gt;&gt;R: Stored row\n    R--&gt;&gt;S: Optional entity\n    S--&gt;&gt;A: Entity or missing-record error\n    A--&gt;&gt;C: JSON response and HTTP status\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPart\nResponsibility\nExample\n\n\n\n\nController\nHTTP inputs, routes, response decisions\nRead an ID from the URL\n\n\nService\nApplication operations and business rules\nDecide what happens if no engineer exists\n\n\nRepository\nPersistence operations\nFind or save a record\n\n\nEntity\nJava representation of persisted data\nSoftwareEngineer\n\n\nDatabase\nStore rows durably\nPostgreSQL table\n\n\n\nThese Java layers can all run inside one Spring Boot application. Creating separate classes does not create separate servers or microservices."
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#setup",
+    "href": "Backend/Spring_Boot_Notes.html#setup",
+    "title": "Spring Boot",
+    "section": "Setup",
+    "text": "Setup\n\n\n\nDependency\nPurpose\n\n\n\n\nSpring Web\nSpring MVC HTTP endpoints and web infrastructure\n\n\nSpring Data JPA\nRepository support for relational persistence\n\n\nPostgreSQL Driver\nJDBC connection to PostgreSQL\n\n\n\nMaven reads dependency and build configuration from pom.xml. Application settings usually live in src/main/resources/application.properties.\nThe generated application class starts Spring:\n@SpringBootApplication\npublic class Application {\n    public static void main(String[] args) {\n        SpringApplication.run(Application.class, args);\n    }\n}\nKeep application components under the application class’s package so default scanning can discover them. Spring Boot combines configuration, component scanning, and auto-configuration; the web starter supplies common web dependencies. Reference\n@RestController\npublic class HelloController {\n    @GetMapping(\"/hello\")\n    public String hello() {\n        return \"Hello Spring Boot\";\n    }\n}\nGET http://localhost:8080/hello invokes this method. A string return value is response text; returning a suitable object or list lets Spring’s message conversion produce JSON. Jackson commonly performs this conversion in the course’s Spring Boot 3 web stack. Reference\nFor example, a Java object containing an ID and name could appear as:\n{\"id\": 7, \"name\": \"James\", \"techStack\": \"Java, PostgreSQL\"}\nSerialization: Java object to JSON response. Deserialization: JSON request to Java object."
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#important-annotations",
+    "href": "Backend/Spring_Boot_Notes.html#important-annotations",
+    "title": "Spring Boot",
+    "section": "Important Annotations",
+    "text": "Important Annotations\n\n\n\n\n\n\n\nAnnotation\nMeaning\n\n\n\n\n@SpringBootApplication\nMain application configuration and startup setup\n\n\n@RestController\nController whose return values become response bodies\n\n\n@RequestMapping\nShared route prefix or request mapping\n\n\n@GetMapping\nHandle an HTTP GET\n\n\n@PostMapping\nHandle an HTTP POST\n\n\n@RequestBody\nConvert the request body into a Java argument\n\n\n@PathVariable\nBind a URL path segment to an argument\n\n\n@Service\nRegister a service component with Spring\n\n\n@Entity\nMark a persistence entity\n\n\n@Id\nIdentify the primary key\n\n\n@GeneratedValue\nConfigure generated identifiers\n\n\n\nExample: a class-level /api/v1/software-engineers mapping plus a method-level /{id} mapping forms /api/v1/software-engineers/{id}. Mapping reference"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#docker-and-postgresql",
+    "href": "Backend/Spring_Boot_Notes.html#docker-and-postgresql",
+    "title": "Spring Boot",
+    "section": "Docker and PostgreSQL",
+    "text": "Docker and PostgreSQL\nAn image packages software and its runtime filesystem. A container is an instance created from an image. Compose describes how to run services using YAML. A volume keeps data independently of the container’s writable layer.\nThis illustrative setup runs PostgreSQL 17 locally:\nservices:\n  db:\n    image: postgres:17\n    environment:\n      POSTGRES_USER: app\n      POSTGRES_PASSWORD: local-demo-password\n      POSTGRES_DB: engineers\n    ports:\n      - \"127.0.0.1:5432:5432\"\n    volumes:\n      - postgres_data:/var/lib/postgresql/data\n\nvolumes:\n  postgres_data:\ndocker compose up -d\ndocker compose ps\ndocker compose logs db\nThe port mapping connects host port 5432 to container port 5432. The named volume retains database files when the container is replaced, unless the volume is also removed. Here the API runs in the IDE while PostgreSQL runs in Docker. Compose reference · Volume reference"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#connect-the-application",
+    "href": "Backend/Spring_Boot_Notes.html#connect-the-application",
+    "title": "Spring Boot",
+    "section": "Connect the application",
+    "text": "Connect the application\nMatching settings for the illustrative Compose file:\nspring.datasource.url=jdbc:postgresql://localhost:5432/engineers\nspring.datasource.username=app\nspring.datasource.password=local-demo-password\nspring.jpa.hibernate.ddl-auto=update\nspring.jpa.show-sql=true\nThe URL identifies the database host, port, and database name. The credentials must match PostgreSQL.\nJPA defines persistence APIs and mappings. Hibernate implements JPA and translates persistence operations into SQL. Spring Data JPA supplies repository abstractions. JDBC and its driver carry database operations to PostgreSQL.\nddl-auto controls schema handling:\n\n\n\nValue\nEffect\n\n\n\n\nnone\nMake no automatic schema changes\n\n\nvalidate\nCheck whether the schema matches the mappings\n\n\nupdate\nAttempt to update the schema\n\n\ncreate\nRecreate the schema on startup\n\n\ncreate-drop\nCreate the schema and drop it on shutdown\n\n\n\nupdate is used here for a local demonstration. Table generation requires a working connection to an existing database; it does not generally create the PostgreSQL database named in the JDBC URL. Schema reference"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#entity-and-repository",
+    "href": "Backend/Spring_Boot_Notes.html#entity-and-repository",
+    "title": "Spring Boot",
+    "section": "Entity and repository",
+    "text": "Entity and repository\nAn abbreviated entity:\n@Entity\npublic class SoftwareEngineer {\n    @Id\n    @GeneratedValue(strategy = GenerationType.IDENTITY)\n    private Integer id;\n\n    private String name;\n    private String techStack;\n\n    protected SoftwareEngineer() {}\n\n    // Add getters and setters for this example's JSON handling.\n}\nUse jakarta.persistence imports with Spring Boot 3. The entity needs an accessible no-argument constructor for JPA. The identifier’s Java type must agree with the repository’s ID type.\npublic interface SoftwareEngineerRepository\n        extends JpaRepository&lt;SoftwareEngineer, Integer&gt; {\n}\nSpring Data provides the implementation at runtime:\n\n\n\nCall\nResult\n\n\n\n\nfindAll()\nA list of entities\n\n\nfindById(id)\nAn Optional containing the entity if found\n\n\nsave(entity)\nSave an entity; may insert or update\n\n\ndeleteById(id)\nDelete by identifier\n\n\n\nYou do not have to handwrite these basic repository methods. JPA reference"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#service-and-dependency-injection",
+    "href": "Backend/Spring_Boot_Notes.html#service-and-dependency-injection",
+    "title": "Spring Boot",
+    "section": "Service and dependency injection",
+    "text": "Service and dependency injection\n@Service\npublic class SoftwareEngineerService {\n    private final SoftwareEngineerRepository repository;\n\n    public SoftwareEngineerService(SoftwareEngineerRepository repository) {\n        this.repository = repository;\n    }\n\n    public List&lt;SoftwareEngineer&gt; getAll() {\n        return repository.findAll();\n    }\n\n    public SoftwareEngineer create(SoftwareEngineer engineer) {\n        return repository.save(engineer);\n    }\n}\nDependency injection means Spring supplies the repository to the constructor. A bean is an object managed by Spring. With a single constructor, @Autowired is unnecessary. The controller can receive its service in the same way. Injection reference"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#controller-and-request-bodies",
+    "href": "Backend/Spring_Boot_Notes.html#controller-and-request-bodies",
+    "title": "Spring Boot",
+    "section": "Controller and request bodies",
+    "text": "Controller and request bodies\n@RestController\n@RequestMapping(\"/api/v1/software-engineers\")\npublic class SoftwareEngineerController {\n    private final SoftwareEngineerService service;\n\n    public SoftwareEngineerController(SoftwareEngineerService service) {\n        this.service = service;\n    }\n\n    @GetMapping\n    public List&lt;SoftwareEngineer&gt; getAll() {\n        return service.getAll();\n    }\n\n    @PostMapping\n    public SoftwareEngineer create(@RequestBody SoftwareEngineer engineer) {\n        return service.create(engineer);\n    }\n}\nIn a POST, @RequestBody asks Spring to read and convert the body into the argument type. JSON input needs an appropriate content type. This annotation alone does not validate business rules. Request body reference\nExample IntelliJ HTTP-client requests:\n### List records\nGET http://localhost:8080/api/v1/software-engineers\n\n### Create a record\nPOST http://localhost:8080/api/v1/software-engineers\nContent-Type: application/json\n\n{\n  \"name\": \"James\",\n  \"techStack\": \"Java, PostgreSQL\"\n}\n\n### Read one record\nGET http://localhost:8080/api/v1/software-engineers/7"
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#lookup-by-id-and-errors",
+    "href": "Backend/Spring_Boot_Notes.html#lookup-by-id-and-errors",
+    "title": "Spring Boot",
+    "section": "Lookup by ID and errors",
+    "text": "Lookup by ID and errors\nA lookup route would accept @PathVariable(\"id\") Integer id and delegate to a service using repository.findById(id).\nOptional forces you to consider absence: either return the entity or choose an error path. Additional clarification: throwing an arbitrary runtime exception does not automatically produce HTTP 404. An API must map the missing-record condition to the intended status, for example through an exception handler or an explicitly configured exception. Do not assume the video implements that mapping without checking the segment."
+  },
+  {
+    "objectID": "Backend/Spring_Boot_Notes.html#troubleshooting-and-recall",
+    "href": "Backend/Spring_Boot_Notes.html#troubleshooting-and-recall",
+    "title": "Spring Boot",
+    "section": "Troubleshooting and recall",
+    "text": "Troubleshooting and recall\n\n\n\n\n\n\n\nSymptom\nWhat to check\n\n\n\n\nConnection refused\nContainer running, port mapping, host and port\n\n\nAuthentication failed\nActual database user/password and application settings\n\n\nDatabase does not exist\nDatabase name and whether that database was created\n\n\nTable missing\nEntity scanning and schema initialization settings\n\n\nRoute returns 404\nHTTP method, route prefix, method mapping, server port\n\n\nPOST cannot be read\nValid JSON, content type, Java property names and accessors\n\n\n\nFurther clarification: a Docker volume and Hibernate schema settings control different things. A volume preserves database files; an application configured to recreate tables can still erase their contents."
+  },
+  {
     "objectID": "Leetcode/rescue-boats.html",
     "href": "Leetcode/rescue-boats.html",
     "title": "Boats (Greedy)",
