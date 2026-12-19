@@ -342,6 +342,182 @@
     ]
   },
   {
+    "objectID": "Backend/databases.html",
+    "href": "Backend/databases.html",
+    "title": "Databases",
+    "section": "",
+    "text": "Characteristic\nDescription\n\n\n\n\nPersistence\nData survives and can be reused by other processes.\n\n\nHomogeneous\nSame format.\n\n\nStructured\nSame layout.\n\n\nConcurrent access\nMaintains data integrity when users and processes are distributed over a network, avoiding conflicts.\n\n\nRecovery\nLogs changes to enable undo and redo and restore a consistent state before a failure.\n\n\nSecurity\nA DBMS implements role-based access control. Beware of SQL injection.\n\n\n\n\n\n\nAtomicity\nConsistency\nIsolation\nDurability (persistence)\n\n\n\n\n\n\n\nTier\nComponent\n\n\n\n\nPresentation tier\nClients\n\n\nBusiness logic tier\nApplication server\n\n\nData tier\nDatabase server",
+    "crumbs": [
+      "Backend",
+      "Databases"
+    ]
+  },
+  {
+    "objectID": "Backend/databases.html#database-characteristics",
+    "href": "Backend/databases.html#database-characteristics",
+    "title": "Databases",
+    "section": "",
+    "text": "Characteristic\nDescription\n\n\n\n\nPersistence\nData survives and can be reused by other processes.\n\n\nHomogeneous\nSame format.\n\n\nStructured\nSame layout.\n\n\nConcurrent access\nMaintains data integrity when users and processes are distributed over a network, avoiding conflicts.\n\n\nRecovery\nLogs changes to enable undo and redo and restore a consistent state before a failure.\n\n\nSecurity\nA DBMS implements role-based access control. Beware of SQL injection.\n\n\n\n\n\n\nAtomicity\nConsistency\nIsolation\nDurability (persistence)\n\n\n\n\n\n\n\nTier\nComponent\n\n\n\n\nPresentation tier\nClients\n\n\nBusiness logic tier\nApplication server\n\n\nData tier\nDatabase server",
+    "crumbs": [
+      "Backend",
+      "Databases"
+    ]
+  },
+  {
+    "objectID": "Backend/databases.html#relational-model",
+    "href": "Backend/databases.html#relational-model",
+    "title": "Databases",
+    "section": "Relational Model",
+    "text": "Relational Model\nA relation has a name (title) and attributes.\n\nRelational Schema\nA relational schema summarises the structure of a table. It contains the name of the relation and the names, order, and domains of its attributes.\nFor example:\nTitle(first_name: TEXT, ...)\nUnderline the primary key in schema notation.\n\n\nRelations and Tables\n\n\n\nRelations\nTables\n\n\n\n\nSet\nMultiset\n\n\nNo duplicates\nAllow duplicates\n\n\nTuples / records\nRows",
+    "crumbs": [
+      "Backend",
+      "Databases"
+    ]
+  },
+  {
+    "objectID": "Backend/databases.html#sql-integrity-constraints",
+    "href": "Backend/databases.html#sql-integrity-constraints",
+    "title": "Databases",
+    "section": "SQL Integrity Constraints",
+    "text": "SQL Integrity Constraints\n\n\n\n\n\n\n\nConstraint\nDescription\n\n\n\n\nPRIMARY KEY\nUnique and non-NULL.\n\n\nNOT NULL\nNon-NULL.\n\n\nUNIQUE\nUnique.\n\n\nFOREIGN KEY\nThe value exists in the referenced table or contains NULL.\n\n\nCHECK\nChecks a Boolean expression.\n\n\n\n\n\n\n\n\n\n\n\n\nConstraint\nColumn constraint\nTable constraint\nNotes\n\n\n\n\nPrimary key\nid VARCHAR(16) PRIMARY KEY\nPRIMARY KEY (id)\nCan consist of one column or a combination of columns.\n\n\nComposite primary key\n—\nPRIMARY KEY (name, ver)\nA primary key containing more than one column.\n\n\nDefault value\nprice NUMERIC NOT NULL DEFAULT 1.00\n—\nUses 1.00 when the value is omitted.\n\n\nUnique value / Candidate key\nemail VARCHAR(64) UNIQUE\nUNIQUE (email)\nEnforces uniqueness. A candidate key must also be non-NULL.\n\n\nForeign key\nid VARCHAR(16) REFERENCES customers(id)\nFOREIGN KEY (name, ver) REFERENCES games(name, ver)\nColumn constraints omit FOREIGN KEY; table constraints require it. For portability, referenced columns should form a primary key or satisfy a UNIQUE constraint.\n\n\nCheck constraint\nprice NUMERIC NOT NULL CHECK (price &gt; 0)\nCHECK (price &gt; 0)\nRequires a positive price. Declare NOT NULL separately when using the table constraint.\n\n\n\n\nReferential Actions\nAn item cannot be deleted or dropped if it is currently being referenced elsewhere.\nThe general form is ON &lt;EVENT&gt; &lt;ACTION&gt;. A CASCADE action propagates an update or deletion.\nid VARCHAR(16) REFERENCES customers(id)\n    ON UPDATE CASCADE\n    ON DELETE CASCADE\n\n\nInserting Data\nINSERT INTO &lt;tbl_name&gt; VALUES (&lt;value&gt;, ...);\n\n\nDeleting a Table\nDROP TABLE customers;\nDeletes the contents and the definition of the table.",
+    "crumbs": [
+      "Backend",
+      "Databases"
+    ]
+  },
+  {
+    "objectID": "Backend/databases.html#further-reading",
+    "href": "Backend/databases.html#further-reading",
+    "title": "Databases",
+    "section": "Further Reading",
+    "text": "Further Reading\n\nSQL Algorithms",
+    "crumbs": [
+      "Backend",
+      "Databases"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html",
+    "href": "Backend/redis_cli_python_cheat_sheet.html",
+    "title": "Redis",
+    "section": "",
+    "text": "Maybe I will try to build a Redis-Like cache from scratch for fun one day",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#connect",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#connect",
+    "title": "Redis",
+    "section": "Connect",
+    "text": "Connect\n\nCLI\nredis-cli -u redis://host:port\nredis-cli -u redis://username:password@host:port\n\nredis-cli\nredis-cli -u redis://localhost:6379\nredis-cli -u redis://myuser:mypassword@localhost:6379\n\ndocker exec -it &lt;container-id-or-name&gt; redis-cli\n\n\nPython\nimport redis\n\nr = redis.Redis(host='localhost', port=6379, db=0)",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#stringsnumbers",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#stringsnumbers",
+    "title": "Redis",
+    "section": "Strings/Numbers",
+    "text": "Strings/Numbers\n\nCLI\n\n\n\nSyntax\nExample\n\n\n\n\nSET key value\nSET myKey \"Hello\"\n\n\nGET key\nGET myKey\n\n\nMGET key [key ...]\nMGET myKey nonExistentKey\n\n\nINCR key\nINCR myCounter\n\n\n\n\n\nPython\nr.set('mykey', 'Hello')\nr.set('mykey2', 'World')\n\nr.get('mykey')\n\nr.mget(['mykey', 'mykey2', 'nonexistantkey'])\n\nr.delete('mykey')\nr.incr('mykey', 1)\nr.get('mykey')",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#generic",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#generic",
+    "title": "Redis",
+    "section": "Generic",
+    "text": "Generic\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nKEYS pattern\nKEYS my*\n\n\nEXISTS key [key ...]\nEXISTS myKey\n\n\nEXPIRE key seconds\nEXPIRE myKey 120\n\n\nTTL key\nTTL myKey\n\n\nPERSIST key\nPERSIST myKey\n\n\nSCAN cursor [MATCH pattern] [COUNT count]\nSCAN 0 MATCH my* COUNT 2\n\n\nDEL key [key ...]\nDEL myKey\n\n\nINFO [section]\nINFO keyspace\n\n\n\n\n\nPython\nr.keys('*')\n\nr.expire('mykey', 10)\n\nr.delete('mykey', 'mykey2')\nscanResult = r.scan(0, match='employee_profile:*')\nr.scan(scanResult[0], match='employee_profile:*')\n\nr.delete('employee_profile:viraj', 'employee_profile:terry',\n         'employee_profile:sheera')\n\nr.ttl('employee_profile:nicol')\n\nr.info('keyspace')",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#hashes",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#hashes",
+    "title": "Redis",
+    "section": "Hashes",
+    "text": "Hashes\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nHSET key field value [field value ...]\nHSET h_employee_profile:101 name \"Nicol\" age 33\n\n\nHGET key field\nHGET h_employee_profile:101 name\n\n\nHGETALL key\nHGETALL h_employee_profile:101\n\n\nHMGET key field1 [field2]\nHMGET h_employee_profile:101 name age\n\n\n\n\n\nPython\nr.hset('h_employee_profile:nicol', 'name', 'Nicol')\n\nr.hgetall('h_employee_profile:nicol')\n\nr.hget('h_employee_profile:nicol', 'name')",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#sets",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#sets",
+    "title": "Redis",
+    "section": "Sets",
+    "text": "Sets\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nSADD key member [member ...]\nSADD mySet \"Hello\"\n\n\nSMEMBERS key\nSMEMBERS mySet\n\n\nSCARD key\nSCARD mySet\n\n\nSISMEMBER key member\nSISMEMBER mySet \"Hello\"\n\n\nSDIFF key1 [key2]\nSDIFF mySet myOtherSet\n\n\nSDIFFSTORE destination key1 [key2]\nSDIFFSTORE myNewSet mySet myOtherSet\n\n\nSREM key member [member ...]\nSREM mySet \"Hello\"\n\n\n\n\n\nPython\nr.sadd('myset', 'Hello')",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#sorted-sets",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#sorted-sets",
+    "title": "Redis",
+    "section": "Sorted sets",
+    "text": "Sorted sets\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nZADD key score member [score member ...]\nZADD myZSet 1 \"one\" 2 \"two\"\n\n\nZRANGE key start stop [WITHSCORES]\nZRANGE myZSet 0 -1\n\n\n\n\n\nPython\nr.zadd('myzset', {'one': 1, 'two': 2, 'three': 3})\n\nr.zrange('myzset', 0, -1, withscores=True)\nr.zrange('myzset', 0, -1)",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#lists",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#lists",
+    "title": "Redis",
+    "section": "Lists",
+    "text": "Lists\n\nCLI\n\n\n\nSyntax\nExample\n\n\n\n\nLPUSH key value [value ...]\nLPUSH myList \"World\"\n\n\nRPUSH key value [value ...]\nRPUSH myList \"Hello\"\n\n\nLRANGE key start stop\nLRANGE myList 0 -1\n\n\nLLEN key\nLLEN myList\n\n\nLPOP key [count]\nLPOP myList\n\n\nRPOP key [count]\nRPOP myList\n\n\n\n\n\nPython\nr.rpush('mylist', 'one', 'two', 'three', 'four', 'five')\nr.lpop('mylist')\nr.lpop('mylist', 2)\n\nr.delete('mylist')\nr.rpush('mylist', 'one', 'two', 'three', 'four', 'five')\nr.lrange('mylist', 0, -1)\nr.lrange('mylist', -3, 2)\n\nr.delete('mylist')\nr.lpush('mylist', 'world')\nr.lpush('mylist', 'hello')\nr.lrange('mylist', 0, -1)",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#streams",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#streams",
+    "title": "Redis",
+    "section": "Streams",
+    "text": "Streams\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nXADD key field value [field value ...]\nXADD myStream * sensorId \"1234\" temperature \"19.8\"\n\n\nXREAD [COUNT count] [BLOCK milliseconds] STREAMS key [key ...] ID [ID ...]\nXREAD COUNT 2 STREAMS myStream 0\n\n\nXRANGE key start end [COUNT count]\nXRANGE myStream 1518951480106-0 1518951480106-0\n\n\nXLEN key\nXLEN myStream\n\n\nXDEL key ID [ID ...]\nXDEL myStream 1518951480106-0\n\n\nXTRIM key MAXLEN [~] count\nXTRIM myStream MAXLEN 0\n\n\n\n\n\nPython\nr.xadd('temperatures:us-ny:10007',\n       {'temp_f': 87.2, 'pressure': 29.69, 'humidity': 46})\nr.xadd('temperatures:us-ny:10007',\n       {'temp_f': 83.1, 'pressure': 29.21, 'humidity': 46.5})\nr.xadd('temperatures:us-ny:10007',\n       {'temp_f': 81.9, 'pressure': 28.37, 'humidity': 43.7})\n\nr.xread({'temperatures:us-ny:10007': '0-0'})",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#json",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#json",
+    "title": "Redis",
+    "section": "JSON",
+    "text": "JSON\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nJSON.SET key path value\nJSON.SET employee_profile:1 . '{\"name\":\"Alice\"}'\n\n\nJSON.GET key [path [path ...]]\nJSON.GET employee_profile:1\n\n\nJSON.NUMINCRBY key path number\nJSON.NUMINCRBY employee_profile:1 .age 5\n\n\nJSON.OBJKEYS key [path]\nJSON.OBJKEYS employee_profile:1\n\n\nJSON.OBJLEN key [path]\nJSON.OBJLEN employee_profile:1\n\n\nJSON.ARRAPPEND key [path] value [value ...]\nJSON.ARRAPPEND employee_profile:1 .colors '\"yellow\"'\n\n\nJSON.ARRINSERT key path index value [value ...]\nJSON.ARRINSERT employee_profile:1 .colors 2 '\"purple\"'\n\n\nJSON.ARRINDEX key path value [start [stop]]\nJSON.ARRINDEX employee_profile:1 .colors '\"purple\"'\n\n\n\n\n\nPython\nr.json().set('employee_profile:nicol', '.', {\n    'name': 'nicol', 'age': 24, 'single': True, 'skills': []})\nr.json().set('employee_profile:nicol', '$.name', 'Nicol')\n\nr.json().get('employee_profile:nicol', '.')\n\nr.json().set('employee_profile:nicol', '$.skills', [])\nr.json().arrappend('employee_profile:nicol', '$.skills', 'python')\nr.json().get('employee_profile:nicol', '$.skills')\n\nr.json().arrindex('employee_profile:nicol', '$.skills', 'python')\nr.json().arrindex('employee_profile:nicol', '$.skills', 'java')",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
+    "objectID": "Backend/redis_cli_python_cheat_sheet.html#search-and-query",
+    "href": "Backend/redis_cli_python_cheat_sheet.html#search-and-query",
+    "title": "Redis",
+    "section": "Search and Query",
+    "text": "Search and Query\n\nCLI\n\n\n\n\n\n\n\nSyntax\nExample\n\n\n\n\nFT.CREATE index [ON HASH / JSON] [PREFIX count prefix [prefix ...]] SCHEMA field_name [AS alias] TEXT / TAG / NUMERIC / GEO ...\nFT.CREATE staff:index ON JSON PREFIX 1 staff: SCHEMA \"$.name\" AS name TEXT \"$.age\" AS age NUMERIC\n\n\nFT.SEARCH index query [RETURN count identifier ...] [SORTBY sortby] [LIMIT offset num]\nFT.SEARCH staff:index \"(@name:'alex')\" RETURN 1 $ LIMIT 0 10\n\n\nFT.AGGREGATE index query [GROUPBY nargs property ...] [REDUCE function nargs arg ...] [SORTBY nargs ...]\nFT.AGGREGATE staff:index \"(@age:[(18 +inf])\" GROUPBY 1 @age REDUCE COUNT_DISTINCT 1 @name AS staff_count\n\n\nFT.INFO index\nFT.INFO staff:index\n\n\nFT.DROPINDEX index [DD]\nFT.DROPINDEX staff:index\n\n\n\n\n\nPython\ntry:\n    r.ft('idx-employees').dropindex()\nexcept:\n    pass\n\nschema = (TextField('$.name', as_name='name', sortable=True), NumericField('$.age', as_name='age', sortable=True),\n          TagField('$.single', as_name='single'), TagField('$.skills[*]', as_name='skills'))\n\nr.ft('idx-employees').create_index(schema, definition=IndexDefinition(\n    prefix=['employee_profile:'], index_type=IndexType.JSON))\n\nr.ft('idx-employees').info()\n\nr.ft('idx-employees').search('Nicol')\nr.ft('idx-employees').search(\"@single:{false}\")\nr.ft('idx-employees').search(\"@skills:{python}\")\nr.ft('idx-employees').search(Query(\"*\").add_filter(NumericFilter('age', 30, 40)))\nr.json().arrappend('employee_profile:karol', '$.skills', 'python', 'java', 'c#')\nr.ft('idx-employees').search(Query(\"@skills:{java}, @skills:{python}\"))\n\nr.ft('idx-employees').aggregate(aggregations.AggregateRequest(\"*\").group_by('@age',\n                                                                            reducers.count().alias('count')).sort_by(\"@age\")).rows\n\nr.ft('idx-employees').aggregate(aggregations.AggregateRequest(\"@skills:{python}\").group_by('@skills',\n                                                                                           reducers.tolist('@name').alias('names'))).rows",
+    "crumbs": [
+      "Backend",
+      "Redis"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Overview",
